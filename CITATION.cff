@@ -1,0 +1,41 @@
+cff-version: 1.2.0
+message: "If you use this solver, please cite the paper in preferred-citation."
+title: "Converging Marshak Wave Solver"
+type: software
+version: 1.0.0
+license: MIT
+repository-code: "https://github.com/ItamarShmelo/Converging-Marshak-Wave-Solver"
+abstract: >-
+  Similarity solutions of the second kind for converging nonlinear Marshak waves: supersonic radiation heat waves
+  that converge onto the centre of a cold medium with a power-law density, in planar, cylindrical or spherical
+  geometry. The solver computes the similarity exponent, the similarity profiles, the physical solution and the
+  surface and bath temperatures that drive the wave in a finite system.
+keywords:
+  - radiative transfer
+  - radiation diffusion
+  - Marshak wave
+  - similarity solution
+  - code verification
+authors:
+  - given-names: Itamar
+    family-names: Giron
+    affiliation: "Racah Institute of Physics, The Hebrew University"
+    orcid: "https://orcid.org/0000-0003-2234-1319"
+preferred-citation:
+  type: article
+  title: "Converging Marshak Waves in Nonhomogeneous Media: Similarity Solutions of the Second Kind of the Radiation Diffusion Equation in Curved Geometries"
+  status: submitted
+  journal: "The Astrophysical Journal Supplement Series"
+  authors:
+    - given-names: Itamar
+      family-names: Giron
+    - given-names: William
+      family-names: Bennett
+    - given-names: Maor
+      family-names: Mizrachi
+    - given-names: Elad
+      family-names: Steinberg
+    - given-names: Ryan G.
+      family-names: McClarren
+    - given-names: Menahem
+      family-names: Krief

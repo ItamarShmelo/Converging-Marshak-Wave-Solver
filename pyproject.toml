@@ -1,0 +1,73 @@
+[build-system]
+requires = ["hatchling>=1.27"]
+build-backend = "hatchling.build"
+
+[project]
+name = "converging-marshak-wave-solver"
+version = "1.0.0"
+description = "Similarity solutions of the second kind for converging nonlinear Marshak waves in nonhomogeneous media"
+readme = "README.md"
+requires-python = "==3.12.*"
+license = "MIT"
+license-files = ["LICENSE"]
+authors = [
+    { name = "Itamar Giron" },
+]
+keywords = ["radiative transfer", "radiation diffusion", "Marshak wave", "similarity solution", "verification"]
+classifiers = [
+    "Development Status :: 5 - Production/Stable",
+    "Intended Audience :: Science/Research",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.12",
+    "Topic :: Scientific/Engineering :: Astronomy",
+    "Topic :: Scientific/Engineering :: Physics",
+]
+dependencies = [
+    "numpy",
+    "scipy>=1.6",
+]
+
+[project.urls]
+Repository = "https://github.com/ItamarShmelo/Converging-Marshak-Wave-Solver"
+
+[project.optional-dependencies]
+examples = [
+    "matplotlib>=3.7",
+]
+
+[tool.hatch.build.targets.wheel]
+only-include = [
+    "converging_marshak_wave_solver.py",
+]
+
+[tool.hatch.build.targets.sdist]
+only-include = [
+    ".gitignore",
+    "CITATION.cff",
+    "LICENSE",
+    "README.md",
+    "pyproject.toml",
+    "uv.lock",
+    "docs/overview.png",
+    "converging_marshak_wave_solver.py",
+    "examples.py",
+    "paper_figures.py",
+    "profile_fits.py",
+    "tests",
+]
+
+[dependency-groups]
+dev = [
+    "matplotlib>=3.11.2",
+    "pytest>=9.2.0",
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = [".", "tests"]
+addopts = "-m 'not slow'"
+markers = ["slow: the full table of delta of the paper (about 6 minutes)"]
+filterwarnings = [
+    "error::DeprecationWarning",
+    "error::PendingDeprecationWarning",
+]
